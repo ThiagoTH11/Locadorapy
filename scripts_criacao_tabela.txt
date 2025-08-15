@@ -1,0 +1,37 @@
+
+scripts executados:
+
+/*CREATE TABLE locacao(
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    cliente VARCHAR(255) NOT NULL,
+    data_devolucao DATE,
+    data_devolucao_prevista DATE,
+    data_retirada DATE NOT NULL,
+    placa VARCHAR(10) NOT NULL,
+    valor_locacao DECIMAL(10, 2) NOT NULL,
+    veiculo VARCHAR(255) NOT NULL,
+	id_veiculo INT NOT NULL,
+	dias_alugados INT NOT NULL,
+	cpf_cliente VARCHAR(100) NOT NULL
+);
+
+CREATE TABLE veiculo (
+    id_veiculo INT AUTO_INCREMENT PRIMARY KEY, 
+    ano INT NOT NULL,                  
+    categoria VARCHAR(50) NOT NULL,    
+    disponivel CHAR(1) NOT NULL,       
+    marca VARCHAR(100) NOT NULL,       
+    modelo VARCHAR(100) NOT NULL,      
+    placa VARCHAR(10) NOT NULL UNIQUE,
+    valor_diaria DECIMAL(10,2 ) NOT NULL	
+
+);
+
+CREATE TABLE cliente (
+    id_cliente INT AUTO_INCREMENT PRIMARY KEY,
+    cpf VARCHAR(11) NOT NULL UNIQUE,  
+    email VARCHAR(255) NOT NULL,      
+    nome VARCHAR(255) NOT NULL,       
+    telefone VARCHAR(15)
+); */
+
